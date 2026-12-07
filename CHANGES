@@ -1,3 +1,12 @@
+2.0.0 2026-12-08
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 3 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: res blocks follow the file names and the image headers;
+    BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line.
+  - Rewritten: README.md.
 
 ## Mon Dec  7 00:00:00 2026 - T1w intensities
 tpl-MNIColin27_T1w.nii.gz is written again from the MNI's file (colin27_t1_tal_lin.nii of
