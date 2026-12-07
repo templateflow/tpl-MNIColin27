@@ -1,4 +1,11 @@
 
+## Mon Dec  7 00:00:00 2026 - T1w intensities
+tpl-MNIColin27_T1w.nii.gz is written again from the MNI's file (colin27_t1_tal_lin.nii of
+mni_colin27_1998_nifti.zip), as int16 with scl_slope max(x) / 32767 and scl_inter 0
+(scripts/rescale_t1w.py): it reads as the MNI's values, 0 to 9,646,290, within about 147.
+The previous copy held those values rescaled so that their 99.9th percentile was 10000,
+rounded to whole numbers and stored as float32 (11,539 distinct values; now 29,640).
+
 ## Sun Jan  9 00:00:00 2022 - TemplateFlow Manager Upload
 Populated contents after NIfTI sanitizing by the TF Manager.
 
