@@ -1,7 +1,7 @@
 1a766221-1c16-4de4-801d-80ad3666f624 oesteban@oscars-MacBook-Pro.local:~/tmp/templateflow/tpl-MNIColin27 timestamp=1649365029.24757s
+3bb3ab1f-aa70-4d3f-a2f8-1e731cf867c3 templateflow maintenance 2026-12-08: stale s3 remote timestamp=1796713508.005505s
 424a930f-2e34-4cab-b8fc-ac83e7309185 templateflow/actions-template run 46674333477 timestamp=1796137381.748878s
 571735ef-5195-46cc-92e2-71f14625d0e3 gin-src timestamp=1649365572.341616s
-571735ef-5195-46cc-92e2-71f14625d0e3 git@8242caf9acd8:/data/repos/templateflow/tpl-mnicolin27.git timestamp=1641753670.976368548s
 7aa2ec37-e871-43ff-acf5-0920a232d757 Colin 27 Average Brain, Stereotaxic Registration Model timestamp=1641753654.980565s
 867548b4-a659-45a1-8e5e-87f788306309 root@596903ce5786:/github/workspace/templateflow/tpl-MNIColin27 timestamp=1649365665.155577s
 9ed4bc9b-a8f1-4a18-8e8a-8502ae0a9fc9 templateflow/actions-template run 48006257033 timestamp=1796712972.643981s
