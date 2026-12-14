@@ -1,0 +1,13 @@
+index	name	abbreviation	color
+0	Background	BG	#000000
+1	Cerebrospinal fluid	CSF	#911d7d
+2	Gray matter	GM	#00ff00
+3	White matter	WM	#0000ff
+4	Fat	fat	#ffff00
+5	Muscles	muscles	#00ffff
+6	Skin and muscles	skin+muscles	#ff00ff
+7	Skull	skull	#ffefd5
+9	Tissue around fat (Fat 2)	fat2	#cd853f
+10	Dura	dura	#00d226
+11	Bone marrow	marrow	#66cdaa
+12	Blood vessels	vessels	#ff1700

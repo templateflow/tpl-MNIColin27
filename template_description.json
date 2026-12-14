@@ -5,38 +5,60 @@
     "Collins DL",
     "Woods R",
     "Toga AW",
-    "Evans AC"
+    "Evans AC",
+    "Aubert-Broche B"
   ],
+  "BIDSVersion": "1.11.0",
   "Curators": [
-    "Esteban O"
+    "Esteban O",
+    "Devenyi GA"
   ],
   "Identifier": "MNIColin27",
   "License": "LicenseRef-HPND-MNI",
   "Name": "Colin 27 Average Brain, Stereotaxic Registration Model",
   "ReferencesAndLinks": [
     "https://doi.org/10.1097/00004728-199803000-00032",
-    "https://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27"
+    "https://doi.org/10.1109/42.712135",
+    "https://doi.org/10.1016/j.neuroimage.2006.03.052",
+    "https://nist.mni.mcgill.ca/colin-27-average-brain/",
+    "https://nist.mni.mcgill.ca/colin-27-average-brain-2008/"
   ],
   "Species": "Homo sapiens",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
     "1": {
-      "zooms": [
-        1.0,
-        1.0,
-        1.0
+      "origin": [
+        -90.0,
+        -126.0,
+        -72.0
       ],
       "shape": [
         181,
         217,
         181
       ],
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "2": {
       "origin": [
-        -90.0,
-        -126.0,
-        -72.0
+        -90.25,
+        -126.25,
+        -72.25
+      ],
+      "shape": [
+        362,
+        434,
+        362
+      ],
+      "zooms": [
+        0.5,
+        0.5,
+        0.5
       ]
     }
-  },
-  "BIDSVersion": "1.11.0",
-  "TemplateFlowVersion": "2.0.0"
+  }
 }

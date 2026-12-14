@@ -1,3 +1,17 @@
+2.1.0 2026-12-14
+  - Added the 2008 0.5 mm Colin 27 release (`res-2`, `362 x 434 x 362`, origin
+    `[-90.25, -126.25, -72.25]` mm) from official `mni_colin27_2008_nifti.zip` and
+    `mni_colin27_2008_fuzzy_nifti.zip` via `scripts/curate.py`:
+    - `res-2` `T1w`, `T2w`, `PDw` (scaled `int16`, `scl_inter = 0`).
+    - `res-2` `desc-tissues_dseg` (unscaled `int16`, 12 whole-head tissue classes,
+      indices 0-7 and 9-12; index 8 unused upstream) plus `tpl-MNIColin27_desc-tissues_dseg.tsv`
+      and `.json`, fixing upstream `mnc2nii` non-integer quantization.
+    - `res-2` 12-class fuzzy tissue `probseg` maps (`BG`, `CSF`, `GM`, `WM`, `fat`, `fat2`,
+      `muscles`, `skin+muscles`, `skull`, `marrow`, `dura`, `vessels`, `float32` in `[0, 1]`),
+      fixing the upstream `mni_colin27_2008_fuzzy_nifti.zip` `1/255` double-division bug.
+  - Updated `template_description.json` and `README.md` with `res-2` grid, authors, and
+    Aubert-Broche et al. (2006) reference.
+
 2.0.0 2026-12-08
   - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 3 files renamed. .renames.tsv
     lists the former names, which the TemplateFlow client serves, with a warning,
