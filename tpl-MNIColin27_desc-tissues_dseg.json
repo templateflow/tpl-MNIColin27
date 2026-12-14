@@ -1,0 +1,3 @@
+{
+  "Description": "12-class discrete whole-head tissue phantom of the 2008 0.5 mm Colin 27 anatomical model (Aubert-Broche et al., 2006), formed by assigning each voxel the tissue class with the largest fuzzy volume fraction. Integer index 8 is unused in the upstream MNI distribution (labels are 0 through 7 and 9 through 12)."
+}
